@@ -157,6 +157,7 @@ Local (stdio): command `npx`, args `["-y", "@ghcardhq/ghcard", "mcp"]`, env
 | Tool | Key | What it does |
 | --- | --- | --- |
 | `create_card` | yes | Create (or reuse) a card for a user, `owner/repo`, or GitHub URL. Returns SVG/PNG links and Markdown/HTML embed snippets. Uses one unit of the daily quota |
+| `preview_card` | yes | Return a PNG image to inspect in the client. One daily card unit on success, with no published link. |
 | `validate_card` | yes | Dry run of `create_card`: checks ids, Pro features and custom designs, uses no quota |
 | `list_templates` | no | Layouts, filterable by scope (profile/repo), Free plan and widget types |
 | `list_palettes` | no | Background palettes |
